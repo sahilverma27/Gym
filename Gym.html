@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Calcutta Fitness</title>
+    <!-- <link rel="stylesheet" href="CSS/Gym.css" /> -->
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500&family=Titillium+Web:wght@900&display=swap" rel="stylesheet">
+</head>
+<style>
+    body {
+        font-family: 'Rajdhani', sans-serif;
+        color:white;
+        margin: 0px;
+        padding: 0px;
+        background-image: url("Image/abs-1850926_1920.jpg");
+    }
+
+.left {
+    display: inline-block;
+    position: absolute;
+    left: 12px;
+    top: 20px;
+}
+
+.mid {
+    display: block;
+    width: 50%;
+    margin: 20px auto;
+}
+
+.right {
+    display: inline-block;
+    position: absolute;
+    right: 12px;
+    top: 20px;
+}
+
+.navbar {
+    display: inline-block;
+}
+
+.navbar li {
+    display: inline-block;
+    font-size: 25px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    padding: 34px 23px;
+}
+
+.navbar li a:hover {
+    color: rgb(84, 51, 51)
+}
+
+.navbar li a.active {
+    color: rgb(84, 51, 51);
+}
+
+.left img {
+    width: 40px;
+}
+
+.name {
+    text-align: center;
+    font-size: larger;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    margin: 0px 5px;
+    padding: 4px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.btn:hover {
+    color: rgb(84, 51, 51);
+}
+
+.image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
+.container {
+    border: 2px solid white;
+    margin: 2px 2px;
+    padding: 20px;
+    display: inline-block;
+    width: 28%;
+    border-radius: 10px;
+    float: right;
+    margin-top: 250px;
+    margin-right: 15px;
+    text-align: center;
+}
+
+.form-group input {
+    text-align: center;
+    padding: 5px;
+    width: 300px;
+    margin: 3px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.container button {
+    background-color: black;
+    color: white;
+    width: 300px;
+    margin-top: 10px;
+    border-radius: 10px;
+    padding: 4px;
+    font-weight: bold;
+}
+</style>
+
+<body>
+    <header class="header">
+        <div class="left">
+            <img src="Image/dumbell.png" alt="" class="image">
+            <div class="name ">The Calcutta Fitness</div>
+        </div>
+        <div class="mid ">
+            <ul class="navbar ">
+                <li><a href="# " class="active ">Home</a></li>
+                <li><a href="# ">About Us</a></li>
+                <li>
+                    <a href="# ">BMI Measure</a>
+                </li>
+                <li><a href="# ">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="right ">
+            <button class="btn ">Call Now</button>
+            <button class="btn ">Email Us</button>
+        </div>
+    </header>
+    <div class="container">
+        <h1>Join the best gym of Kolkata!!</h1>
+        <form action="noaction.php"></form>
+        <div class="form-group">
+            <input type="text" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+            <input type="text" placeholder="Enter your age">
+        </div>
+        <div class="form-group">
+            <input type="text" placeholder="Enter your gender">
+        </div>
+        <div class="form-group">
+            <input type="number" placeholder="Enter your contact number">
+        </div>
+        <button class="btn">Submit</button>
+    </div>
+</body>
+
+</html>
